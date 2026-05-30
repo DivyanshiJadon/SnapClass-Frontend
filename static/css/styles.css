@@ -39,18 +39,18 @@ h4{
 
 }
 
-.app-logo{
+.app_logo{
     display:flex;
     align-items: center;
     gap: 12px;
 }
 
-.app-logo img{
+.app_logo img{
     height: 38px;
     width:auto;
 }
 
-.logo-text{
+.app_logo-text{
     font-family: 'Climate Crisis';
     font-size: 1.6rem;
     color: white;
@@ -413,8 +413,8 @@ color: var(--primary)
     font-weight: 500;
 }
 
-.teacher-flow{
-    padding: 120px 80px;
+.journey{
+    padding:120px 80px;
 }
 
 .flow-container{
@@ -477,11 +477,11 @@ margin: 0 auto;
         padding: 8px 16px;
     }
 
-    .logo img {
+    .app_logo img {
         height: 28px;
     }
 
-    .logo-text {
+    .app_logo-text {
         font-size: 1.1rem;
     }
 
@@ -559,7 +559,7 @@ margin: 0 auto;
         padding: 20px;
     }
 
-    .teacher-flow {
+    .journey {
         padding: 60px 16px;
     }
 
